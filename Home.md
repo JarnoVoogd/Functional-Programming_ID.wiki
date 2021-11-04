@@ -1,4 +1,4 @@
-# Welkom bij mijn wiki van Functional Programming
+# Welkom bij mijn Functional Programming wiki
 ---
 In deze wiki houd ik dagelijks (althans, dat was de bedoeling) bij wat ik gedaan heb en wat ik nog moet doen. 
 
