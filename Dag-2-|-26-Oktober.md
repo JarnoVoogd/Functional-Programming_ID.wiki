@@ -21,7 +21,7 @@ Console.log(huisdierData);
 Deze for-loop loopt door alle arrays met data in data.json en slaat alle data die bij "favourite-pet" hoort op in de array huisdierData. De data is alleen niet 'schoon', er zitten inconsistenties in zoals hieronder te zien is:
 
 ```
-'kat',
+  'kat',
   'hond',
   'Hond',
   'Vis',
