@@ -256,6 +256,7 @@ Output:
   'Kat'
 ```
 
+Nu is alle favoriete huisdier data opgeschoond!
 
 ## Recap
 
@@ -263,4 +264,5 @@ Output:
 - Ik heb de data van het favoriete huisdier opgeschoond.
 
 ### Planning voor morgen
+- Ik wil optellen hoeveel huisdieren er zijn per soort.
 - Ik wil iets doen met de favoriete datum data.
