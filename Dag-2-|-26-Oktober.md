@@ -1,4 +1,4 @@
-Vandaag ben ik begonnnen met uitzoeken hoe ik data uit het json bestand kon halen, dit bleek heel simpel te zijn. Met het volgende regeltje code importeer ik de data uit de dataset;
+Vandaag ben ik begonnnen met uitzoeken hoe ik data uit het json bestand kon halen, dit bleek heel simpel te zijn. Met het volgende regeltje code importeer ik de data uit de dataset:
 
 ```
 import data from "./data.json";
