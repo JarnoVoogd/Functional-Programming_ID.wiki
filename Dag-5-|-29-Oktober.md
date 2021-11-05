@@ -55,7 +55,7 @@ function convertToRoman(num) {
   return roman.join("");
 }
 ```
-[Link naar de pagina](https://stackoverflow.com/questions/9083037/convert-a-number-into-a-roman-numeral-in-javascript)
+[Link naar de pagina waar ik de code vandaan heb](https://stackoverflow.com/questions/9083037/convert-a-number-into-a-roman-numeral-in-javascript)
 
 Ik wist niet hoe ik deze functie goed toe kon passen, ik had meerdere dingen geprobeerd en ik kwam er maar niet uit. Ik heb toen Daan Zwarthoed om hulp gevraagd en hij kwam  met een, achteraf gezien, hele logische oplossing:
 
