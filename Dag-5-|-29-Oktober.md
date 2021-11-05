@@ -68,6 +68,127 @@ favoDatumData.forEach((datum) => {
 });
 ```
 
+Nadat de data omgezet is naar romeinse cijfers moesten de omgezette cijfers in een nieuw array gezet worden. Ik heb dus een lege array aangemaakt genaamd correcteData. Om de data in de lege array te krijgen heb ik een for-loop gebruikt.
+
+Code:
+```
+for (let i = 0; i < favoDatumData.length; i++) {
+  correcteData.push(favoDatumData[i]);
+}
+
+Console.log(correcteData)
+```
+Output:
+```
+  [ 'XV', 'I', 'MCMXCIX' ],
+  [ 'VII', 'VI', 'MMII' ],
+  [ 'XXIV', 'VII', 'MM' ],
+  [ 'X', 'VII', 'MCMXCIX' ],
+  [ 'IV', 'II', 'MM' ],
+  [ 'XXXI', 'XII', 'MMXXI' ],
+  [ 'XXV', 'XII', 'MMXX' ],
+  [ 'XX', 'VII', 'MMXIX' ],
+  [ 'XXI', 'III', 'MCMXCV' ],
+  [ 'XVII', 'VII', 'MMXIX' ],
+  [ 'XIV', 'IV', 'MCMXCVI' ],
+  [ 'I', 'I', 'I' ],
+  [ 'XIV', 'IX', 'MCMXCVIII' ],
+  [ 'XXVIII', 'VII', 'MCMXCVIII' ],
+  [ 'VII', 'XI', 'MM' ],
+  [ 'IV', 'II', 'MCMXCVII' ],
+  [ 'XX', 'IV', 'MDCCCLXXXIX' ],
+  [ 'XX', 'IV', 'MDCCCLXXXIX' ],
+  [ 'VIII', 'VIII', 'MCMXCIX' ],
+  [ 'V', 'VI', 'MMXX' ],
+  [ 'XX', 'IV', 'CDXX' ],
+  [ 'I', 'I', 'I' ],
+  [ 'XI', 'IX', 'MMI' ],
+  [ 'II', 'II', 'MMII' ],
+  [ 'II', 'II', 'MMII' ],
+  [ 'XXI', 'X', 'MCMLXV' ],
+  [ 'XXIV', 'X', 'MMXXI' ],
+  [ 'XXV', 'XII', 'MM' ],
+  [ 'XXV', 'XII', 'MMXXII' ],
+  [ 'XXIV', 'XI', 'MM' ],
+  [ 'XX', 'VII', 'MCMXCIX' ],
+  [ 'XXV', 'X', 'MMXXI' ],
+  [ 'XXI', 'VI', 'MMXXII' ],
+  [ 'XVI', 'I', 'MMXXI' ]
+```
+De data was omgezet naar romeinse cijfers maar nogsteeds gesplit. De data moest weer aan elkaar net zoals je een datum normaal zou schrijven, 07/11/2000 of 07-11-2000. Ik heb gekozen voor de weergave met streepjes. Om de drie aparte strings binnen  elk array weer aan elkaar te plakken heb ik een korte functie geschreven genaamd rejoin.
+
+Code:
+```
+function rejoin(string) {
+  let array = string.join("-");
+  return array;
+}
+```
+Deze functie plakt in feite  strings aan elkaar met een "-" ertussen.
+
+De functie rejoin heb ik toegevoegd aan de push in de for-loop, zo wordt de data in een nieuwe array gezet en meteen aan elkaar geplakt met een "-" ertussen.
+
+Code:
+```
+for (let i = 0; i < favoDatumData.length; i++) {
+  correcteData.push(rejoin(favoDatumData[i]));
+}
+
+Console.log(correcteData)
+```
+Output:
+```
+  'XV-I-MCMXCIX',      'VII-VI-MMII',
+  'XXIV-VII-MM',       'X-VII-MCMXCIX',
+  'IV-II-MM',          'XXXI-XII-MMXXI',
+  'XXV-XII-MMXX',      'XX-VII-MMXIX',
+  'XXI-III-MCMXCV',    'XVII-VII-MMXIX',
+  'XIV-IV-MCMXCVI',    'I-I-I',
+  'XIV-IX-MCMXCVIII',  'XXVIII-VII-MCMXCVIII',
+  'VII-XI-MM',         'IV-II-MCMXCVII',
+  'XX-IV-MDCCCLXXXIX', 'XX-IV-MDCCCLXXXIX',
+  'VIII-VIII-MCMXCIX', 'V-VI-MMXX',
+  'XX-IV-CDXX',        'I-I-I',
+  'XI-IX-MMI',         'II-II-MMII',
+  'II-II-MMII',        'XXI-X-MCMLXV',
+  'XXIV-X-MMXXI',      'XXV-XII-MM',
+  'XXV-XII-MMXXII',    'XXIV-XI-MM',
+  'XX-VII-MCMXCIX',    'XXV-X-MMXXI',
+  'XXI-VI-MMXXII',     'XVI-I-MMXXI'
+```
+Dit was precies wat ik wilde doen, de data omzetten naar romeinse cijfers en weer mooi tonen als een datum.
+
+Nu wil ik graag optellen hoevaak elk romeinse cijfer voorkomt, in alle data.
+
+Om dit te kunnen doen moest ik eerst de huidige data omzetten naar één lange string. Althans, dit hoeft niet per se maar maakt het tellen wel een stuk makkelijker. Ik heb een variabale aangemaakt waarin ik zeg dat de array correcteData omgezet moet worden naar een string. Deze variabele kan ik later gebruiken bij het tellen.
+
+Code:
+```
+let datumString = correcteData.toString();
+```
+Om daadwerkelijk te tellen heb ik een object gemaakt waarin ik per romeins cijfer definieer hoe die getelt moet worden. 
+
+Ik zeg dat datumString uitgevoerd moet worden, dus alle data wordt omgezet naar 1 lange string. Hierna gebruik ik .replaceAll om elk karakter, dat niet het karakter is wat ik op wil tellen, te replacen met '' oftewel niks. Nadat alle karakters, behalve degene die we willen optellen, omgezet zijn naar '' kunnen we gewoon de lengte van de string gebruiken als aantal. Er is namelijk niks meer over in de string behalve de karakters die we willen tellen!
+
+Dit is mogelijk door de '^' die ik plaats voor het gewenste karakter. Als de '^' er niet zou staan zou ik juist het gewenste karakter replacen met ''. 
+
+Code:
+```
+let aantalKeer = {
+  M: datumString.replaceAll(/[^M]/g, "").length,
+  C: datumString.replaceAll(/[^C]/g, "").length,
+  X: datumString.replaceAll(/[^X]/g, "").length,
+  V: datumString.replaceAll(/[^V]/g, "").length,
+  I: datumString.replaceAll(/[^I]/g, "").length,
+};
+
+Console.log("Hoevaak komt elk romeinse cijfer voor?", aantalKeer);
+```
+Output:
+```
+Hoevaak komt elk romeinse cijfer voor? { M: 60, C: 26, X: 97, V: 39, I: 114 }
+```
+
 ## Recap
 
 ### Wat heb ik gedaan?
