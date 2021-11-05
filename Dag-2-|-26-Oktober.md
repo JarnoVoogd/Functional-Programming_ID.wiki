@@ -18,7 +18,46 @@ for (let i = 0; i < data.length; i++) {
 Console.log(huisdierData);
 ```
 
-Deze for-loop loopt door alle arrays met data in data.json en slaat alle data die bij "favourite-pet" hoort op in de array huisdierData.
+Deze for-loop loopt door alle arrays met data in data.json en slaat alle data die bij "favourite-pet" hoort op in de array huisdierData. De data is alleen niet 'schoon', er zitten inconsistenties in zoals hieronder te zien is:
+
+```
+'kat',
+  'hond',
+  'Hond',
+  'Vis',
+  'Kat',
+  'Kat',
+  'Hond',
+  'Hond',
+  'Kat',
+  'Hond',
+  'Kat',
+  'Hond',
+  'Kat',
+  'Kat',
+  'hond',
+  'Kat',
+  'Hond',
+  'Wasbeer',
+  'Hond',
+  'kat',
+  'Leguaan',
+  'Dachshund',
+  'Kip',
+  'hond of hamster',
+  'hond',
+  'Hond',
+  'Hond',
+  'Hond',
+  'Vogel',
+  'Hond',
+  'Kat',
+  'Capricornis sumatraensis',
+  'Hond',
+  'Kat'
+```
+
+Deze inconsistenties ga ik morgen aanpakken.
 
 ## Recap
 
