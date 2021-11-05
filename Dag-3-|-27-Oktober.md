@@ -215,7 +215,7 @@ Output:
   'Kat'
 ```
 
-Nu dit ook gelukt was had ik nog één ding te doen, 'hond of hamster' oplossen. Hierbij heb ik wat hulp gekregen van Stein, uit mijn groepje.
+Nu dit ook gelukt was had ik nog één ding te doen, 'hond of hamster' oplossen. Hierbij heb ik wat hulp gekregen van Stein Bergervoet, uit mijn groepje.
 ```
 function twoSpaces(string) {
   let array = string.split(" ");
