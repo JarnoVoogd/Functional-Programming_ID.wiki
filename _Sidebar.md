@@ -1,8 +1,8 @@
-🏠[## Home](https://github.com/JarnoVoogd/Functional-Programming_ID/wiki)
+## [🏠 Home ](https://github.com/JarnoVoogd/Functional-Programming_ID/wiki)
 
-📁 ## Project
+## [📁 Project ]()
 
-📅 ## Logboek
+## [📅 Logboek ]()
 
 ### Week 1
 
