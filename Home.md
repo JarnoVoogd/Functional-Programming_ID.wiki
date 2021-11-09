@@ -1,10 +1,13 @@
+In deze wiki houd ik dagelijks (althans, dat was de bedoeling) bij wat ik gedaan heb en wat ik nog moet doen.
+
+De wiki is opgedeeld in de volgende onderdelen:
 
 
-🏠 [ ## Home ](https://github.com/JarnoVoogd/Functional-Programming_ID/wiki)
+🏠 [## Home ](https://github.com/JarnoVoogd/Functional-Programming_ID/wiki)
 
-📁 [ ## Project ]
+📁 [## Project ]()
 
-📅  [## Logboek ]
+📅  [## Logboek ]()
 
 ### Week 1
 
