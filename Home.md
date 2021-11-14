@@ -5,8 +5,6 @@ De wiki is opgedeeld in de volgende onderdelen:
 
 ## [🏠 Home ](https://github.com/JarnoVoogd/Functional-Programming_ID/wiki)
 
-## [📁 Project ]()
-
 ## [📅 Logboek ]()
 
 ### Week 1
