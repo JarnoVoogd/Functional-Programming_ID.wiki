@@ -21,7 +21,7 @@ De wiki is opgedeeld in de volgende onderdelen:
 
 ### Week 2
 
-[Dag 6]()
+[Dag 6](https://github.com/JarnoVoogd/Functional-Programming_ID/wiki/Dag-6-%7C-1-November)
 
 [Dag 7]()
 
