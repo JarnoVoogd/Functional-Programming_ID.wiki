@@ -22,7 +22,7 @@
 
 [Dag 8]()
  
-[Dag 9]()
+[Dag 9](https://github.com/JarnoVoogd/Functional-Programming_ID/wiki/Dag-9-%7C-4-November)
 
 [Dag 10]()
 
