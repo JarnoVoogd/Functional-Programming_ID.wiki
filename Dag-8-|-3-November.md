@@ -35,7 +35,7 @@ output:
   'white',  'black'
 ]
 ```
-Ik moest werken vandaag dus ik heb verder niet veel kunnen doen. Morgen ga ik verder met de data en een begin maken met het schrijven van documentatie.
+Ik moest werken vandaag dus ik heb verder niet veel kunnen doen. Morgen ga ik verder met de data.
 
 
 ## Recap
