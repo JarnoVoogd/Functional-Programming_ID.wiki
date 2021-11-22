@@ -25,7 +25,7 @@ De wiki is opgedeeld in de volgende onderdelen:
 
 [Dag 7](https://github.com/JarnoVoogd/Functional-Programming_ID/wiki/Dag-7-%7C-2-November)
 
-[Dag 8]()
+[Dag 8](https://github.com/JarnoVoogd/Functional-Programming_ID/wiki/Dag-8-%7C-3-November)
  
 [Dag 9](https://github.com/JarnoVoogd/Functional-Programming_ID/wiki/Dag-9-%7C-4-November)
 
