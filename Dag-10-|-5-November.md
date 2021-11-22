@@ -1,0 +1,1 @@
+Vandaag was het eindgesprek, ik heb dit vak gehaald. Ik moet alleen nog even mijn documentatie aanvullen.
