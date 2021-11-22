@@ -18,7 +18,7 @@
 
 [Dag 6](https://github.com/JarnoVoogd/Functional-Programming_ID/wiki/Dag-6-%7C-1-November)
 
-[Dag 7]()
+[Dag 7](https://github.com/JarnoVoogd/Functional-Programming_ID/wiki/Dag-7-%7C-2-November)
 
 [Dag 8]()
  
