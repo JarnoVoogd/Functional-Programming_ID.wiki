@@ -28,7 +28,7 @@ In deze wiki houd ik dagelijks (althans, dat was de bedoeling) bij wat ik gedaan
  
 [Dag 9](https://github.com/JarnoVoogd/Functional-Programming_ID/wiki/Dag-9-%7C-4-November)
 
-[Dag 10]()
+[Dag 10](https://github.com/JarnoVoogd/Functional-Programming_ID/wiki/Dag-10-%7C-5-November)
 
 ## 
 
