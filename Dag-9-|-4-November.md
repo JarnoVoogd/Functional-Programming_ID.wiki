@@ -71,7 +71,7 @@ output:
   'green, yellow': 1, white: 1
 ]
 ```
-Hier ga ik het bij houden voor dit vak.
+
 ## Recap
 
 ### Wat heb ik gedaan?
